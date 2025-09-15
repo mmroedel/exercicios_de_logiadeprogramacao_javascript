@@ -1,0 +1,2 @@
+# exercicios_de_logiadeprogramacao_javascript
+**exerciciosdejs1_ao_14
